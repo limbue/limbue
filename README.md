@@ -1,5 +1,7 @@
 # Hi, I'm Stephan
-# I am M.Sc. student in Computational Science at FU Berlin, focusing on climate science.
+
+After 15 years in wireless and embedded engineering, I am an M.Sc. student in Computational Science at FU Berlin, focusing on climate science.
+
 ## What I'm building
 - [solar-climate-risk-api](https://github.com/limbue/solar-climate-risk-api): solar site assessment and climate risk summaries from NASA POWER and DWD open data
 
